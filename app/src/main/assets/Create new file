@@ -1,1 +1,6 @@
-
+{
+  "mode": "local",
+  "url": "https://example.com",
+  "title": "تطبيقي",
+  "allowZoom": false
+}
